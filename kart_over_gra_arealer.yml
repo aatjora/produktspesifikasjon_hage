@@ -2,6 +2,7 @@ metadataId: c5f09d79-1546-495c-8b36-91efd4008bd7
 output_directory: produktspesifikasjon
 product_slug: kart_over_gra_arealer
 updated: '2026-12-02'
+outputs: geopackage,postgis,xsd,jsonschema,odcs,pygeoapi
 scopes:
 - name: Kart over grå arealer
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Statens%20kartverk/KartOverGr%C3%A5Arealer-20260101.xml
