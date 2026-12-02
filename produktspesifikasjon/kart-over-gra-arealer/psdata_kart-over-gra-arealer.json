@@ -202,6 +202,82 @@
         ],
         "deliveryScope": "Tjeneste"
       }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: kart-over-gra-arealer",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/kart-over-gra-arealer/kart-over-gra-arealer/kart-over-gra-arealer.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "PostGIS-skript: kart-over-gra-arealer.postgis",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/kart-over-gra-arealer/kart-over-gra-arealer/kart-over-gra-arealer.postgis.sql",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "SQL"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: kart-over-gra-arealer",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/kart-over-gra-arealer/kart-over-gra-arealer/schema/xsd/INPUT/kart-over-gra-arealer.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: kart-over-gra-arealer",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/kart-over-gra-arealer/kart-over-gra-arealer/schema/jsonschema/INPUT/kartovergraarealer/kart-over-gra-arealer.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
     }
   ],
   "metadataSection": {
@@ -241,7 +317,7 @@
     "datafangst_og_produksjon": 0,
     "vedlikehold": 4,
     "presentasjon": 2,
-    "leveranse": 38,
+    "leveranse": 64,
     "metadata": 15,
     "tilleggsinformasjon": 2,
     "datamodell": 690
