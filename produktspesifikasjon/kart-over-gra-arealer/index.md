@@ -145,6 +145,10 @@ Lett tilgjengelige oversikter over grå arealer i Norge vil være et viktig kunn
 | Geonorge nedlastning | [Lenke](https://nedlasting.geonorge.no/api/capabilities/c5f09d79-1546-495c-8b36-91efd4008bd7) | GEONORGE:DOWNLOAD | GeoPackage | fylkesvis, kommunevis, landsfiler |
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/KartOverGraArealer_AtomFeedGeoPackage.xml) | W3C:AtomFeed | GeoPackage | fylkesvis, kommunevis, landsfiler |
 | Kart over grå arealer WMS (Testversjon 1) | [Lenke](https://wms.nibio.no/cgi-bin/graa_areal?service=wms&request=GetCapabilities) | WMS-tjeneste | [{}] |  |
+| GeoPackage: kart-over-gra-arealer | [Lenke](https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/kart-over-gra-arealer/kart-over-gra-arealer/kart-over-gra-arealer.gpkg) | Nedlasting | GPKG |  |
+| PostGIS-skript: kart-over-gra-arealer.postgis | [Lenke](https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/kart-over-gra-arealer/kart-over-gra-arealer/kart-over-gra-arealer.postgis.sql) | Nedlasting | SQL |  |
+| GML/XSD-skjema: kart-over-gra-arealer | [Lenke](https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/kart-over-gra-arealer/kart-over-gra-arealer/schema/xsd/INPUT/kart-over-gra-arealer.xsd) | Nedlasting | XSD |  |
+| JSON Schema: kart-over-gra-arealer | [Lenke](https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/kart-over-gra-arealer/kart-over-gra-arealer/schema/jsonschema/INPUT/kartovergraarealer/kart-over-gra-arealer.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
 
