@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:egendatamodell="https://skjema.geonorge.no/SOSI/produktspesifikasjon/hager/egen-datamodell/1.0" xmlns:gml="http://www.opengis.net/gml/3.2" elementFormDefault="qualified" targetNamespace="https://skjema.geonorge.no/SOSI/produktspesifikasjon/hager/egen-datamodell/1.0" version="1.0">
+  <import namespace="http://www.opengis.net/gml/3.2" schemaLocation="http://schemas.opengis.net/gml/3.2.1/gml.xsd"/>
+  <!--XML Schema document created by ShapeChange - http://shapechange.net/-->
+  <element name="TreBusk" substitutionGroup="gml:AbstractFeature" type="egendatamodell:TreBuskType">
+    <annotation>
+      <documentation>Trær og Busker</documentation>
+    </annotation>
+  </element>
+  <complexType name="TreBuskType">
+    <complexContent>
+      <extension base="gml:AbstractFeatureType">
+        <sequence>
+          <element name="posisjon" type="gml:PointPropertyType">
+            <annotation>
+              <documentation>Posisjonen til tre eller busk, målt der stamme går ned i bakke.</documentation>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="høyde" type="double">
+            <annotation>
+              <documentation>Høyde fra bakke til toppen av tre eller busk, målt i meter</documentation>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="art" type="string">
+            <annotation>
+              <documentation>Artsbetegnelse på norsk</documentation>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="variant" type="string">
+            <annotation>
+              <documentation>Variant av art, eks "Maiden's blush", "Åkerø"</documentation>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="artVitenskapelig" type="string">
+            <annotation>
+              <documentation>Vitenskapelig artsbetegnelse (latin)</documentation>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="navn" type="string">
+            <annotation>
+              <documentation>Egennavn på treet eller busken (eks. "Jungelen", "Tuntreet", "Sommerepletreet", "Eddie").</documentation>
+            </annotation>
+          </element>
+          <element maxOccurs="unbounded" minOccurs="0" name="blomstring" type="date">
+            <annotation>
+              <documentation>Omtrentlig dato når det er vanlig at treet eller busken blomstrer.  Dersom blomstringstiden er lang, kan flere datoer benyttes.</documentation>
+            </annotation>
+          </element>
+          <element maxOccurs="unbounded" minOccurs="0" name="høsting" type="date">
+            <annotation>
+              <documentation>Omtrentlig dato når det er vanlig at frukt eller bær fra treet eller busken kan høstes.  Dersom høstingstiden er lang, kan flere datoer benyttes.</documentation>
+            </annotation>
+          </element>
+        </sequence>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="TreBuskPropertyType">
+    <sequence minOccurs="0">
+      <element ref="egendatamodell:TreBusk"/>
+    </sequence>
+    <attributeGroup ref="gml:AssociationAttributeGroup"/>
+    <attributeGroup ref="gml:OwnershipAttributeGroup"/>
+  </complexType>
+</schema>

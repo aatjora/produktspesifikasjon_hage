@@ -1,0 +1,63 @@
+{
+  "$comment": "JSON Schema document created by ShapeChange - https://shapechange.net/",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://skjema.geonorge.no/SOSI/produktspesifikasjon/hager/egen-datamodell/egendatamodell/egen-datamodell.json",
+  "definitions": {
+    "TreBusk": {
+      "description": "Trær og Busker",
+      "type": "object",
+      "properties": {
+        "geometry": {
+          "$ref": "https://geojson.org/schema/Point.json"
+        },
+        "@type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "høyde": {
+          "description": "Høyde fra bakke til toppen av tre eller busk, målt i meter",
+          "type": "number"
+        },
+        "art": {
+          "description": "Artsbetegnelse på norsk",
+          "type": "string"
+        },
+        "variant": {
+          "description": "Variant av art, eks \"Maiden\u0027s blush\", \"Åkerø\"",
+          "type": "string"
+        },
+        "artVitenskapelig": {
+          "description": "Vitenskapelig artsbetegnelse (latin)",
+          "type": "string"
+        },
+        "navn": {
+          "description": "Egennavn på treet eller busken (eks. \"Jungelen\", \"Tuntreet\", \"Sommerepletreet\", \"Eddie\").",
+          "type": "string"
+        },
+        "blomstring": {
+          "description": "Omtrentlig dato når det er vanlig at treet eller busken blomstrer.  Dersom blomstringstiden er lang, kan flere datoer benyttes.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "date"
+          },
+          "uniqueItems": true
+        },
+        "høsting": {
+          "description": "Omtrentlig dato når det er vanlig at frukt eller bær fra treet eller busken kan høstes.  Dersom høstingstiden er lang, kan flere datoer benyttes.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "date"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "@type"
+      ]
+    }
+  }
+}

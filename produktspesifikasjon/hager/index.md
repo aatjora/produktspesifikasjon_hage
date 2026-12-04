@@ -77,3 +77,11 @@ logo: ""
 
 ➡️ [Se full datamodell for omfang "Egen datamodell" (diagram per pakke og objektkatalog)](egen-datamodell/objektkatalog.html)
 
+## Leveranse
+
+| Tjeneste | Endepunkt | Type | Format | Leveranseenheter |
+| --- | --- | --- | --- | --- |
+| GeoPackage: egen-datamodell | [Lenke](https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/hager/egen-datamodell/egen-datamodell.gpkg) | Nedlasting | GPKG |  |
+| GML/XSD-skjema: egen-datamodell | [Lenke](https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/hager/egen-datamodell/schema/xsd/INPUT/egen-datamodell.xsd) | Nedlasting | XSD |  |
+| JSON Schema: egen-datamodell | [Lenke](https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/hager/egen-datamodell/schema/jsonschema/INPUT/egendatamodell/egen-datamodell.json) | Nedlasting | JSON Schema |  |
+
