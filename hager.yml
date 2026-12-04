@@ -4,6 +4,7 @@ dataset_organization: Hagegnomenes Landsforening
 output_directory: produktspesifikasjon
 product_slug: hager
 updated: '2026-12-04'
+outputs: geopackage,xsd,jsonschema
 scopes:
 - name: Egen datamodell
   url: inputs/hager/egen-datamodell.feature_types.json
