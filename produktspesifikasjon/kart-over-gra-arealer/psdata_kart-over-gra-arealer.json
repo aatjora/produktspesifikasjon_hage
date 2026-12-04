@@ -283,7 +283,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-02",
+    "metadataDate": "2026-12-03",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -320,7 +320,7 @@
     "leveranse": 64,
     "metadata": 15,
     "tilleggsinformasjon": 2,
-    "datamodell": 690
+    "datamodell": 774
   },
   "specificationContact": "Miljødirektoratet, [magnhild.sletten@miljodir.no](mailto:magnhild.sletten@miljodir.no)"
 }

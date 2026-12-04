@@ -195,6 +195,7 @@
       "format": "uri"
     },
     "Identifikasjon": {
+      "description": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
       "type": "object",
       "properties": {
         "lokalId": {
@@ -222,6 +223,7 @@
       "format": "uri"
     },
     "Kopidata": {
+      "description": "angivelse av at objektet er hentet fra en kopi av originaldata\n\nMerknad:\nKan benyttes dersom man gjør et uttak av en database som ikke inneholder originaldataene.",
       "type": "object",
       "properties": {
         "områdeId": {

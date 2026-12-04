@@ -195,7 +195,15 @@ Oppdateringsdato kan være forskjellig fra datafangsdato ved at data som er regi
     <attributeGroup ref="gml:AssociationAttributeGroup"/>
     <attributeGroup ref="gml:OwnershipAttributeGroup"/>
   </complexType>
-  <element name="Identifikasjon" substitutionGroup="gml:AbstractObject" type="kartovergraarealer:IdentifikasjonType"/>
+  <element name="Identifikasjon" substitutionGroup="gml:AbstractObject" type="kartovergraarealer:IdentifikasjonType">
+    <annotation>
+      <documentation>Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.
+
+Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.
+
+Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.</documentation>
+    </annotation>
+  </element>
   <complexType name="IdentifikasjonType">
     <sequence>
       <element name="lokalId" type="string">
@@ -235,7 +243,14 @@ Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for 
       <element ref="kartovergraarealer:Identifikasjon"/>
     </sequence>
   </complexType>
-  <element name="Kopidata" substitutionGroup="gml:AbstractObject" type="kartovergraarealer:KopidataType"/>
+  <element name="Kopidata" substitutionGroup="gml:AbstractObject" type="kartovergraarealer:KopidataType">
+    <annotation>
+      <documentation>angivelse av at objektet er hentet fra en kopi av originaldata
+
+Merknad:
+Kan benyttes dersom man gjør et uttak av en database som ikke inneholder originaldataene.</documentation>
+    </annotation>
+  </element>
   <complexType name="KopidataType">
     <sequence>
       <element name="områdeId" type="integer">
