@@ -1,0 +1,57 @@
+[
+  {
+    "name": "TreBusk",
+    "description": "Trær og Busker",
+    "abstract": false,
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "GM_Point",
+        "cardinality": "1",
+        "description": "Posisjonen til tre eller busk, målt der stamme går ned i bakke."
+      },
+      {
+        "name": "høyde",
+        "type": "Real",
+        "cardinality": "0..1",
+        "description": "Høyde fra bakke til toppen av tre eller busk, målt i meter"
+      },
+      {
+        "name": "art",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "Artsbetegnelse på norsk"
+      },
+      {
+        "name": "variant",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "Variant av art, eks \"Maiden's blush\", \"Åkerø\""
+      },
+      {
+        "name": "artVitenskapelig",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "Vitenskapelig artsbetegnelse (latin)"
+      },
+      {
+        "name": "navn",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "Egennavn på treet eller busken (eks. \"Jungelen\", \"Tuntreet\", \"Sommerepletreet\", \"Eddie\")."
+      },
+      {
+        "name": "blomstring",
+        "type": "Date",
+        "cardinality": "0..*",
+        "description": "Omtrentlig dato når det er vanlig at treet eller busken blomstrer.  Dersom blomstringstiden er lang, kan flere datoer benyttes."
+      },
+      {
+        "name": "høsting",
+        "type": "Date",
+        "cardinality": "0..*",
+        "description": "Omtrentlig dato når det er vanlig at frukt eller bær fra treet eller busken kan høstes.  Dersom høstingstiden er lang, kan flere datoer benyttes."
+      }
+    ]
+  }
+]
