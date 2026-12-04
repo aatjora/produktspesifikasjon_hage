@@ -33,6 +33,65 @@
     }
   ],
   "metadataLinked": false,
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: egen-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/hager/egen-datamodell/egen-datamodell.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: egen-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/hager/egen-datamodell/schema/xsd/INPUT/egen-datamodell.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: egen-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/aatjora/produktspesifikasjon_hage/main/produktspesifikasjon/hager/egen-datamodell/schema/jsonschema/INPUT/egendatamodell/egen-datamodell.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    }
+  ],
   "chapterAutofill": {
     "om_spesifikasjonen": 3,
     "om_produktet": 6,
@@ -45,7 +104,7 @@
     "datafangst_og_produksjon": 0,
     "vedlikehold": 0,
     "presentasjon": 0,
-    "leveranse": 0,
+    "leveranse": 20,
     "metadata": 0,
     "tilleggsinformasjon": 0,
     "datamodell": 118
